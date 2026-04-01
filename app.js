@@ -1,4 +1,4 @@
-const AIRLINES = Array.isArray(window.AIRLINES) ? window.AIRLINES : [];
+﻿const AIRLINES = Array.isArray(window.AIRLINES) ? window.AIRLINES : [];
 const collator = new Intl.Collator("pt-BR", { sensitivity: "base" });
 
 const state = {
@@ -64,10 +64,6 @@ function normalizeText(value) {
     .replace(/\s+/g, " ")
     .trim()
     .toLowerCase();
-}
-
-function humanValue(value, fallback = "Nao informado") {
-  return value ? String(value) : fallback;
 }
 
 function buildIndex(item) {
@@ -190,14 +186,10 @@ function buildSummary(total, visibleCount) {
 function buildResultCard(item) {
   return `
     <article class="result-card">
-      <h3>${item.airline}</h3>
-      <span class="result-card__pill">${item.country}</span>
-      <p class="result-card__description">
-        Use esta opção se a companhia coincidir com o voo informado no seu pacote 4way.
-      </p>
-      <p class="result-card__meta">
-        IATA ${humanValue(item.iata)} · Prefixo ${humanValue(item.prefix)}
-      </p>
+      <div class="result-card__content">
+        <span class="result-card__pill">${item.country}</span>
+        <h3>${item.airline}</h3>
+      </div>
       <a
         class="result-link"
         href="${item.url}"
@@ -283,3 +275,4 @@ if (document.fonts?.ready) {
 window.addEventListener("resize", syncCountrySelectWidth);
 
 bootstrap();
+
