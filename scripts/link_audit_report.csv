@@ -1,0 +1,194 @@
+idx,airline,country,url,status,code,final_url,note
+1,Aegean Airlines,Grécia,https://en.aegeanair.com/plan/check-in/,http_error,403,https://en.aegeanair.com/plan/check-in/,status_403
+2,Aer Lingus,Irlanda,https://www.aerlingus.com/prepare/check-in-options/online/,ok,200,https://www.aerlingus.com/prepare/check-in-options/online/,
+3,Aeroflot,Rússia,https://www.aeroflot.ru/us-en/information/airport/checkin/web_checkin,http_error,503,https://www.aeroflot.ru/us-en/information/airport/checkin/web_checkin,status_503
+4,Aeroitalia,Itália,https://checkin.aeroitalia.com/,http_error,403,https://book.aeroitalia.com/check-in-search,status_403
+5,Aerolineas Argentinas,Argentina,https://checkin.aerolineas.com.ar/dx/ARCI/,ok,200,https://checkin.aerolineas.com.ar/dx/ARCI/,
+6,Aeroméxico,México,https://www.aeromexico.com/en-us/check-in-options,ok,200,https://www.aeromexico.com/en-us/check-in-options,
+7,Afriqiyah Airways,Líbia,https://checkin.afriqiyah.aero/dx/8UCI/#/check-in/start?locale=en-GB,ok,200,https://checkin.afriqiyah.aero/dx/8UCI/#/check-in/start?locale=en-GB,
+8,Air Algerie,Argélia,https://airalgerie.dz/en/plan-your-trip/check-in/,ok,200,https://airalgerie.dz/en/plan-your-trip/check-in/,
+9,Air Arabia Egypt,Egito,https://www.airarabia.com/en/Check-in/Online-Check-In,ok,200,https://www.airarabia.com/en/check-in/online-check-in,
+10,Air Austral,França,https://www.air-austral.com/en/prepare-your-flight/check-in-online.html,http_error,403,https://www.air-austral.com/en/prepare-your-flight/check-in-online.html,status_403
+11,Air Botswana,Botsuana,https://airbotswana.co.bw/check-policy,ok,200,https://airbotswana.co.bw/check-policy,
+12,Air Cairo,Egito,https://aircairo.com/en-eg/online-check-in,http_error,403,https://aircairo.com/en-eg/online-check-in,status_403
+13,Air Cambodia,Camboja,https://www.aircambodia.com/en/check-in,ok,200,https://www.aircambodia.com/en/check-in,
+14,Air Canada,Canadá,https://www.aircanada.com/home/us/en/aco/checkin,ok,200,https://www.aircanada.com/home/us/en/aco/checkin,
+15,Air Caraïbes,Martinica,https://www.aircaraibes.com/en/check-in,http_error,404,https://www.aircaraibes.com/en/check-in,status_404
+16,Air China,China,https://www.airchina.us/US/GB/booking/online-check-in/,ok,200,https://www.airchina.us/US/GB/booking/online-check-in/,
+17,Air Côte d'Ivoire,Costa do Marfim,https://digital.aircotedivoire.com/ssci/identification?lang=en-GB,ok,200,https://digital.aircotedivoire.com/ssci/identification?lang=en-GB,
+18,Air Europa,Espanha,https://www.aireuropa.com/en/flights/check-in,ok,200,https://www.aireuropa.com/,
+19,Air France,França,https://wwws.airfrance.us/check-in,request_error,,,timeout
+20,Air Greenland,Groenlândia,https://www.airgreenland.com/check-in/,ok,200,https://www.airgreenland.com/check-in/,
+21,Air India,Índia,https://www.airindia.com/in/en/manage/web-checkin.html,request_error,,,timeout
+22,Air Macau,Macau,https://www.airmacau.com.mo/#/checkIn/home,ok,200,https://www.airmacau.com.mo/#/checkIn/home,
+23,Air Madagascar,Madagáscar,https://madagascarairlines.com/en/check-in,http_error,403,https://madagascarairlines.com/en/check-in,status_403
+24,Air Mauritius,Maurícia,https://www.airmauritius.com/en/book-and-manage/check-in-online,ok,200,https://www.airmauritius.com/en/book-and-manage/check-in-online,
+25,Air New Zealand,Nova Zelândia,https://www.airnewzealand.com/online-check-in,ok,200,https://www.airnewzealand.com/online-check-in,
+26,Air Niugini,Papua-Nova Guiné,https://dxcheckin.airniugini.com.pg/dx/PXCI/,ok,200,https://dxcheckin.airniugini.com.pg/dx/PXCI/,
+27,Air Panama,Panamá,https://ibe.airpanama.com/booking/widget/?carrier=7p&lang=en,ok,200,https://ibe.airpanama.com/booking/widget/?carrier=7p&lang=en,
+28,Air Senegal,Senegal,https://flyairsenegal.com/en/contact-2/check-in/,request_error,,,URLError:SSLCertVerificationError
+29,Air Serbia,Sérvia,https://www.airserbia.com/en/info-and-help/support/check-in-options,http_error,403,https://www.airserbia.com/en/info-and-help/support/check-in-options,status_403
+30,Air Seychelles,Seychelles,https://fly.airseychelles.com/en/before-you-fly/web-checkin,ok,200,https://fly.airseychelles.com/en/before-you-fly/web-checkin,
+31,Air Tahiti,Polinésia Francesa,https://checkin.si.amadeus.net/static/PRD/VT/#/checkin,ok,200,https://checkin.si.amadeus.net/static/PRD/VT/#/checkin,
+32,Air Tahiti Nui,Polinésia Francesa,https://us.airtahitinui.com/online-checkin,ok,200,https://us.airtahitinui.com/online-checkin,
+33,Air Tanzania,Tanzânia,https://book-airtanzania.crane.aero/ibe/checkin/search,http_error,403,https://book-airtanzania.crane.aero/ibe/checkin/search,status_403
+34,Air Transat,Canadá,https://www.airtransat.com/en-US/online-check-in-en-us,ok,200,https://www.airtransat.com/en-US/online-check-in-en-us,
+35,Air Vanuatu,Vanuatu,https://www.airvanuatu.com/plan-and-book/online-check-in,soft_error,200,https://www.airvanuatu.com/manage/online-check-in,soft_404
+36,Air Zimbabwe,Zimbabwe,Check in online não disponível,invalid_url,,,non_http_url
+37,AirAsia,Malásia,https://www.airasia.com/check-in/en/gb,ok,200,https://www.airasia.com/check-in/en/gb,
+38,airBaltic,Letônia,https://www.airbaltic.com/en/check-in,ok,200,https://www.airbaltic.com/en/check-in,
+39,Aircalin,Nova Caledônia,https://us.aircalin.com/en/check-in,ok,200,https://us.aircalin.com/en/check-in,
+40,Airlines PNG,Papua-Nova Guiné,https://pngair.com.pg/online-check-in/,soft_error,200,https://pngair.com.pg/online-check-in/,soft_404
+41,Airlink,África do Sul,https://www.flyairlink.com/check-in,ok,200,https://www.flyairlink.com/check-in,
+42,Airnorth,Austrália,https://www.flyairnorth.com/flights/checking,ok,200,https://www.flyairnorth.com/flights/checking,
+43,Alaska Airlines,Estados Unidos,https://www.alaskaair.com/checkin,ok,200,https://reservations.alaskaair.com/checkin/?int=AS_Vanity_checkin||2023-smscheckin||-prodID:Awareness,
+44,All Nippon Airways,Japão,https://www.ana.co.jp/en/us/travel-information/online-check-in/,ok,200,https://www.ana.co.jp/en/us/travel-information/online-check-in/,
+45,Allegiant Air,Estados Unidos,https://www.allegiantair.com/checkin,http_error,403,https://www.allegiantair.com/checkin,status_403
+46,American Airlines,Estados Unidos,https://www.aa.com/reservation/flightCheckInViewReservationsAccess.do,http_error,403,https://www.aa.com/reservation/flightCheckInViewReservationsAccess.do,status_403
+47,Andes Líneas Aéreas,Argentina,https://checkin.andesonline.com/#/,ok,200,https://checkin.andesonline.com/#/,
+48,Arik Air,Nigéria,https://arikair.crane.aero/ibe/checkin/search,http_error,403,https://arikair.crane.aero/ibe/checkin/search,status_403
+49,Arkia,Israel,https://www.arkia.co.il/en/web-checkin-main,http_error,403,https://www.arkia.co.il/en/web-checkin-main,status_403
+50,Armênia Airways,Armênia,https://checkin.armeniaairways.am/check-in/?lang=en#/search,ok,200,https://checkin.armeniaairways.am/check-in/?lang=en#/search,
+51,Asiana Airlines,Coreia do Sul,https://flyasiana.com/I/DE/EN/CheckIn.do,ok,200,https://flyasiana.com/I/DE/EN/CheckIn.do,
+52,Austrian Airlines,Áustria,https://www.austrian.com/xx/en/online-check-in,http_error,403,https://www.austrian.com/xx/en/online-check-in,status_403
+53,Avianca,Colômbia,https://www.avianca.com/en/your-booking/online-check-in/,request_error,,,timeout
+54,Avianca Costa Rica,Costa Rica,https://www.avianca.com/en/your-booking/online-check-in/,request_error,,,timeout
+55,Avianca El Salvador,El Salvador,https://www.avianca.com/en/your-booking/online-check-in/,request_error,,,timeout
+56,Avianca Guatemala,Guatemala,https://www.avianca.com/en/your-booking/online-check-in/,request_error,,,timeout
+57,Avianca Honduras,Honduras,https://www.avianca.com/en/your-booking/online-check-in/,request_error,,,timeout
+58,Avianca Nicaragua,Nicarágua,https://www.avianca.com/en/your-booking/online-check-in/,request_error,,,timeout
+59,Avior Airlines,Venezuela,https://checkin.avior.com.ve/,ok,200,https://checkin.avior.com.ve/,
+60,Azerbaijan Airlines,Azerbaijão,https://www.azerbaijanairlines.it/en/web-checkin,ok,200,https://www.azerbaijanairlines.it/en/web-checkin,
+61,Azul Linhas Aéreas,Brasil,https://www.voeazul.com.br/checkin,request_error,,,timeout
+62,Bangkok Airways,Tailândia,https://www.bangkokair.com/online-check-in,http_error,403,https://www.bangkokair.com/online-check-in,status_403
+63,Batik Air,Indonésia,Não disponível,invalid_url,,,non_http_url
+64,Biman Bangladesh Airlines,Bangladesh,https://checkin.biman-airlines.com/dx/BGCI/,ok,200,https://checkin.biman-airlines.com/dx/BGCI/,
+65,Boliviana de Aviación,Bolívia,https://www.boa.bo/check-in,http_error,404,https://www.boa.bo/check-in,status_404
+66,Breeze Airways,Estados Unidos,https://www.flybreeze.com/check-in/search,http_error,403,https://www.flybreeze.com/check-in/search,status_403
+67,British Airways,Reino Unido,https://www.britishairways.com/check-in/,ok,200,https://www.britishairways.com/check-in/,
+68,Brussels Airlines,Bélgica,https://www.brusselsairlines.com/xx/en/check-in-options-and-info/online-check-in-options,http_error,403,https://www.brusselsairlines.com/xx/en/check-in-options-and-info/online-check-in-options,status_403
+69,Buraq Air,Líbia,https://buraq.aero/check-in-information/,ok,200,https://buraq.aero/check-in-information/,
+70,Caribbean Airlines,Trinidad e Tobago,https://www.caribbean-airlines.com/#/plan-your-trip/check-in,ok,200,https://www.caribbean-airlines.com/#/plan-your-trip/check-in,
+71,Cathay Pacific,Hong Kong,https://www.cathaypacific.com/mb/#!/en_US/olci/login,ok,200,https://www.cathaypacific.com/mb/#!/en_US/olci/login,
+72,Cayman Airways,Ilhas Cayman,https://dx.checkin.caymanairways.com/dx/KXCI/,ok,200,https://dx.checkin.caymanairways.com/dx/KXCI/,
+73,Cebu Pacific,Filipinas,https://www.cebupacificair.com/en-PH/pages/travel-info/check-in-options-online,request_error,,,URLError:gaierror
+74,Cemair,África do Sul,https://www.cemair.co.za/Check-In.html,ok,200,https://www.cemair.co.za/Check-In.html,
+75,China Airlines,Taiwan,https://calec.china-airlines.com/eCheckin/eCheckin_home.aspx?country=us&locale=en,http_error,403,https://calec.china-airlines.com/eCheckin/eCheckin_home.aspx?country=us&locale=en,status_403
+76,China Eastern Airlines,China,https://us.ceair.com/en/check-in.html,ok,200,https://us.ceair.com/en/check-in.html,
+77,China Southern Airlines,China,https://www.csair.com/gb/en/online_checkin/,ok,200,https://www.csair.com/gb/en/online_checkin/,
+78,Conviasa,Venezuela,https://www.conviasa.aero/,ok,200,https://www.conviasa.aero/,
+79,Copa Airlines,Panamá,https://checkin.copaair.com/,ok,200,https://checkin.copaair.com/,
+80,Croatia Airlines,Croácia,https://wci.croatiaairlines.hr/web,ok,200,https://wci.croatiaairlines.hr/web,
+81,Cubana de Aviación,Cuba,https://checkin.si.amadeus.net/static/PRD/CU/#/identificación,ok,200,https://checkin.si.amadeus.net/static/PRD/CU/#/identificación,
+82,Daallo Airlines,Djibouti,https://reservations.daallo.com/check-in/search,ok,200,https://reservations.daallo.com/check-in/search,
+83,Delta Air Lines,Estados Unidos,https://www.delta.com/us/en/check-in-security/overview,ok,200,https://www.delta.com/us/en/check-in-security/overview,
+84,Druk Air,Butão,https://drukair.com.bt/experience/before-you-fly/web-check-in/,ok,200,https://drukair.com.bt/experience/before-you-fly/web-check-in/,
+85,EasyJet,Reino Unido,https://www.easyjet.com/en/help/booking-and-check-in/check-in,ok,200,https://www.easyjet.com/en/help/booking-and-check-in/check-in,
+86,Edelweiss Air,Suíça,https://www.flyedelweiss.com/us/en/fly/at-the-airport/check-in/online-check-in.html,http_error,403,https://www.flyedelweiss.com/us/en/fly/at-the-airport/check-in/online-check-in.html,status_403
+87,EgyptAir,Egito,https://www.egyptair.com/en/fly/check-in/pages/web-check-in.aspx,http_error,403,https://www.egyptair.com/en/fly/check-in/pages/web-check-in.aspx,status_403
+88,El Al Israel Airlines,Israel,https://www.elal.com/Checkin/Home/new_Identification,ok,200,https://www.elal.com/heb/general/miscellaneous/recovery-flights-check-in,
+89,Emirates,Emirados Árabes,https://www.emirates.com/us/english/manage-booking/online-check-in/,ok,200,https://www.emirates.com/us/english/manage-booking/online-check-in/,
+90,Ethiopian Airlines,Etiópia,https://www.ethiopianairlines.com/book/check-in/web-check-in,ok,200,https://www.ethiopianairlines.com/book/check-in/web-check-in,
+91,Etihad Airways,Emirados Árabes,https://www.etihad.com/en-us/manage/check-in,request_error,,,ConnectionResetError
+92,Eurowings,Alemanha,https://www.eurowings.com/en/my-trip/checkin.html,http_error,403,https://www.eurowings.com/en/my-trip/checkin.html,status_403
+93,Fiji Airways,Fiji,https://www.fijiairways.com/en-au/travel-and-services/check-in,request_error,,,timeout
+94,Finnair,Finlândia,https://www.finnair.com/us/en/check-in,http_error,403,https://www.finnair.com/us/en/check-in,status_403
+95,Flydubai,Emirados Árabes,https://www.flydubai.com/en/flying-with-us/check-in/online-check-in/,request_error,,,timeout
+96,FlyEgypt,Egito,Não disponível,invalid_url,,,non_http_url
+97,FlySafair,África do Sul,https://www.flysafair.co.za/check-in,ok,200,https://www.flysafair.co.za/check-in,
+98,Frontier Airlines,Estados Unidos,https://www.flyfrontier.com/travel/my-trips/check-in/,ok,200,https://www.flyfrontier.com/travel/my-trips/check-in/,
+99,Garuda Indonesia,Indonésia,https://www.garuda-indonesia.com/sg/en/garuda-indonesia-experience/on-ground/check-in/index,http_error,403,https://www.garuda-indonesia.com/sg/en/garuda-indonesia-experience/on-ground/check-in/index,status_403
+100,GOL Linhas Aéreas,Brasil,https://www.voegol.com.br/check-in,http_error,404,https://www.voegol.com.br/check-in,status_404
+101,Gulf Air,Barein,https://dxcheckin.gulfair.com/dx/GFCI/,ok,200,https://dxcheckin.gulfair.com/dx/GFCI/,
+102,Hainan Airlines,China,https://www.hainanairlines.com/TW/GB/Check-in,ok,200,https://www.hainanairlines.com/TW/GB/Check-in,
+103,Hawaiian Airlines,Estados Unidos,https://checkin.hawaiianairlines.com/,http_error,403,https://checkin.hawaiianairlines.com/,status_403
+104,Hong Kong Express,Hong Kong,https://www.hkexpress.com/en,request_error,,,URLError:SSLCertVerificationError
+105,Iberia,Espanha,https://www.iberia.com/us/online-checkin/,request_error,,,URLError:SSLCertVerificationError
+106,Icelandair,Islândia,https://www.icelandair.com/,http_error,403,https://www.icelandair.com/,status_403
+107,IndiGo,Índia,https://www.goindigo.in/web-check-in.html,request_error,,,timeout
+108,Iraqi Airways,Iraque,https://online.iraqiairways.com.iq/ssci/identification?lang=en-gb,http_error,403,https://online.iraqiairways.com.iq/ssci/identification?lang=en-gb,status_403
+109,Israir,Israel,https://www.israir.co.il/English/Passengers_Info/Digital_Check_In_Procedure,http_error,403,https://www.israir.co.il/English/Passengers_Info/Digital_Check_In_Procedure,status_403
+110,ITA Airways,Itália,https://www.ita-airways.com/en_us/fly-ita/check-in/online-check-in.html,http_error,403,https://www.ita-airways.com/en_us/fly-ita/check-in/online-check-in.html,status_403
+111,Japan Airlines,Japão,https://www.jal.co.jp/jp/en/inter/boarding/online-checkin/,request_error,,,timeout
+112,Jazeera Airways,Kuwait,https://www.jazeeraairways.com/en-bh/book-manage/check-in-online,ok,200,https://www.jazeeraairways.com/en-bh/book-manage/check-in-online,
+113,Jet2,Reino Unido,https://www.jet2.com/en/Login,request_error,,,URLError:SSLCertVerificationError
+114,JetBlue,Estados Unidos,https://www.jetblue.com/help/checking-in/check-in-online,ok,200,https://www.jetblue.com/help/checking-in/check-in-online,
+115,Jetstar Asia,Singapura,https://checkin.jetstar.com/sg/en/checkin?pid=secondarynav:checkin,request_error,,,timeout
+116,KamAir,Afeganistão,https://book-kamair.crane.aero/ibe/checkin/search,http_error,403,https://book-kamair.crane.aero/ibe/checkin/search,status_403
+117,Kenya Airways,Quênia,https://www.kenya-airways.com/en/book-manage/post-booking/check-in/,ok,200,https://www.kenya-airways.com/en/book-manage/post-booking/check-in/,
+118,KLM,Holanda,https://www.klm.com/check-in,request_error,,,timeout
+119,Korean Air,Coreia do Sul,https://www.koreanair.com/check-in?hl=en,http_error,403,https://www.koreanair.com/check-in?hl=en,status_403
+120,Kuwait Airways,Kuwait,https://www.kuwaitairways.com/en/online-check-in,ok,200,https://www.kuwaitairways.com/en/online-check-in,
+121,Lacsa,Costa Rica,https://www.avianca.com/en/your-booking/online-check-in/,request_error,,,timeout
+122,Lao Airlines,Laos,https://laoairlines.com/en/check-in-online/,ok,200,https://laoairlines.com/en/check-in-online/,
+123,LATAM Airlines Brasil,Brasil,https://www.latamairlines.com/br/pt/check-in,request_error,,,timeout
+124,LATAM Airlines Chile,Chile,https://www.latamairlines.com/cl/es/check-in,request_error,,,timeout
+125,LATAM Airlines Equador,Equador,https://www.latamairlines.com/ec/es/check-in,request_error,,,timeout
+126,LATAM Airlines Paraguai,Paraguai,https://www.latamairlines.com/py/en/check-in,request_error,,,timeout
+127,LATAM Airlines Perú,Peru,https://www.latamairlines.com/pe/es/check-in,request_error,,,timeout
+128,Linhas Aéreas de Moçambique,Moçambique,https://www.lam.co.mz/en/your-trip/check-in-online,ok,200,https://www.lam.co.mz/en/your-trip/check-in-online,
+129,Lion Air,Indonésia,https://www.bookcabin.com/?check-in=1,ok,200,https://www.bookcabin.com/?check-in=1,
+130,LOT Polish Airlines,Polônia,https://www.lot.com/us/en/check-in,ok,200,https://www.lot.com/us/en/check-in,
+131,Lufthansa,Alemanha,https://www.lufthansa.com/us/en/online-check-in,http_error,403,https://www.lufthansa.com/us/en/online-check-in,status_403
+132,Malaysia Airlines,Malásia,https://online.malaysiaairlines.com/ssci/identification,ok,200,https://online.malaysiaairlines.com/ssci/identification,
+133,MIAT Mongolian Airlines,Mongólia,https://www.miat.com/index.php?lang=en#,ok,200,https://www.miat.com/en/index.php,
+134,Middle East Airlines,Líbano,https://digital.mea.com.lb/check-in/identification,ok,200,https://digital.mea.com.lb/check-in/identification,
+135,Myanmar Airways International,Myanmar,https://www.maiair.com/plan-your-journey/before-you-fly/check-in-procedures,http_error,403,https://www.maiair.com/plan-your-journey/before-you-fly/check-in-procedures,status_403
+136,Nepal Airlines,Nepal,https://book-nac.crane.aero/ibe/reservation,ok,200,https://book-nac.crane.aero/ibe/reservation,
+137,Nile Air,Egito,https://www.nileair.com/check-in,ok,200,https://www.nileair.com/check-in,
+138,Nouvelair,Tunísia,https://www.nouvelair.com/en/contenu/enregistrement-en-ligne,ok,200,https://www.nouvelair.com/en/contenu/enregistrement-en-ligne,
+139,Olympic Air,Grécia,https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/check-in-info/online-check-in/,http_error,403,https://www.olympicair.com/en/travel-information/travelling-with-olympic-air/check-in-info/online-check-in/,status_403
+140,Oman Air,Omã,https://dxcheckin.omanair.com/dx/WYCI/,ok,200,https://dxcheckin.omanair.com/dx/WYCI/,
+141,Pacific Airlines,Vietname,https://fly.pacificairlines.com.vn/dx/VNBL/#/home?tabIndex=1,ok,200,https://fly.pacificairlines.com.vn/dx/VNBL/#/home?tabIndex=1,
+142,Pakistan International Airlines,Paquistão,https://www.piac.com.pk/facilities/web-mobile-check-in,http_error,403,https://www.piac.com.pk/facilities/web-mobile-check-in,status_403
+143,Philippine Airlines,Filipinas,https://www.philippineairlines.com/us/en/check-in-online.html,ok,200,https://www.philippineairlines.com/us/en/check-in-online.html,
+144,Pobeda,Rússia,https://www.flypobeda.ru/en/services/checkin,soft_error,200,https://www.flypobeda.ru/en/services/checkin,soft_404|page not found|not found
+145,Porter Airlines,Canadá,https://www.flyporter.com/en-us/manage-flights/web-check-in,http_error,403,https://www.flyporter.com/en-us/manage-flights/web-check-in,status_403
+146,Precision Air,Tanzânia,https://ibe.precisionairtz.com/booking?carrier=PW&module=manage,ok,200,https://ibe.precisionairtz.com/booking?carrier=PW&module=manage,
+147,Qantas Airways,Austrália,https://www.qantas.com/en-us/manage-booking/check-in,ok,200,https://www.qantas.com/en-us/manage-booking/check-in,
+148,Qatar Airways,Qatar,https://cki.qatarairways.com/,ok,200,https://cki.qatarairways.com/cki/,
+149,Royal Air Maroc,Marrocos,https://www.royalairmaroc.com/us-en/booking/online-check-in,ok,200,https://www.royalairmaroc.com/us-en/booking/online-check-in,
+150,Royal Brunei,Brunei,https://www.flyroyalbrunei.com/brunei/en/book-manage/online-check-in/,ok,200,https://www.flyroyalbrunei.com/brunei/en/book-manage/online-check-in/,
+151,Royal Jordanian,Jordânia,https://www.rj.com/en/info-and-tips/check-in-options/online-check-in,request_error,,,URLError:TimeoutError
+152,RwandAir Express,Ruanda,https://digital.rwandair.com/ssci/identification,ok,200,https://digital.rwandair.com/ssci/identification,
+153,Ryanair,Irlanda,https://www.ryanair.com/gb/en/lp/check-in,ok,200,https://www.ryanair.com/gb/en/lp/check-in,
+154,S7 Airlines,Rússia,https://www.s7.ru/en/home/online_services/check-in//,ok,200,https://www.s7.ru/en/pages/onlayn-registratsiya-na-reys/,
+155,SATA/Azores Airlines,Portugal,https://www.azoresairlines.pt/en/before-boarding/check-in,ok,200,https://www.azoresairlines.pt/en/before-boarding/check-in,
+156,Satena,Colômbia,https://www.satena.com/es/web-check-in,ok,200,https://www.satena.com/es/web-check-in,
+157,Scandinavian Airlines,Dinamarca,https://www.flysas.com/us-en/,ok,200,https://www.flysas.com/us-en,
+158,Sichuan Airlines,China,https://global.sichuanair.com/www/?country=US-EN,ok,200,https://global.sichuanair.com/www/?country=US-EN,
+159,Silver Airways,Estados Unidos,https://www.silverairways.com/,request_error,,,URLError:ConnectionRefusedError
+160,Singapore Airlines,Singapura,https://www.singaporeair.com/en_UK/plan-and-book/check-in-online/,ok,200,https://www.singaporeair.com/en_UK/plan-and-book/your-booking/checkin/,
+161,Sky Airline,Chile,https://check-in.skyairline.com/en/unitedstates,ok,200,https://check-in.skyairline.com/en/unitedstates,
+162,Skymark,Japão,https://www.skymark.co.jp/en/checkin/,ok,200,https://www.skymark.co.jp/en/checkin/,
+163,Smartwings,República Tcheca,https://www.smartwings.com/online-odbaveni,http_error,403,https://www.smartwings.com/online-odbaveni,status_403
+164,Solomon Airlines,Ilhas Salomão,https://www.flysolomons.com/flight-information/check-in,ok,200,https://www.flysolomons.com/experience/check-in-times,
+165,South African Airways,África do Sul,https://www.flysaa.com/manage-fly/manage/check-in,ok,200,https://www.flysaa.com/manage-fly/manage/check-in,
+166,Southwest Airlines,Estados Unidos,https://www.southwest.com/air/check-in/,ok,200,https://www.southwest.com/air/check-in/,
+167,SpiceJet,Índia,https://book.spicejet.com/CheckIn.aspx,ok,200,https://book.spicejet.com/CheckIn.aspx,
+168,Spirit Airlines,Estados Unidos,https://www.spirit.com/home-check-in,ok,200,https://www.spirit.com/home-check-in,
+169,SriLankan Airlines,Sri Lanka,https://www.srilankan.com/online-checkin,ok,200,https://www.srilankan.com/online-checkin,
+170,Sriwijaya Air,Indonésia,Não disponível,invalid_url,,,non_http_url
+171,Star Perú,Peru,https://ibe.kiu.solutions/booking/widget?carrier=2i&module=webcheckin,ok,200,https://ibe.kiu.solutions/booking/widget?carrier=2i&module=webcheckin,
+172,Sunwing,Canadá,https://checkin.sunwing.ca,ok,200,https://www.sunwing.ca/en/airline-information,
+173,Surinam Airways,Suriname,https://reservations.flyslm.com/ibe/checkin/search,ok,200,https://reservations.flyslm.com/ibe/checkin/search,
+174,Swiss International Air Lines,Suíça,https://www.swiss.com/ch/en/fly/check-in/online-check-in,http_error,403,https://www.swiss.com/ch/en/fly/check-in/online-check-in,status_403
+175,TAAG Linhas Aéreas de Angola,Angola,https://flytaag.com/pt/Planear/Check-in/Check-in-online,ok,200,https://flytaag.com/en/Plan/Check-in/Online-check-in,
+176,TACV Cabo Verde Airlines,Cabo Verde,https://book-caboverde.crane.aero/ibe/checkin/search?lang=en,ok,200,https://book-caboverde.crane.aero/ibe/checkin/search?lang=en,
+177,TAP Air Portugal,Portugal,https://www.flytap.com/en-dk/check-in-information,ok,200,https://www.flytap.com/en-dk/check-in-information,
+178,Tarom,Romênia,https://www.tarom.ro/en/flights-and-reservations/online-check-in/,ok,200,https://www.tarom.ro/en/flights-and-reservations/online-check-in/,
+179,Tassili Airlines,Argélia,https://fly.tassiliairlines.com/B2C/en/WebCheckin,request_error,,,URLError:SSLCertVerificationError
+180,Thai Airways,Tailândia,https://www.thaiairways.com/en-th/content/check-in/,ok,200,https://www.thaiairways.com/en-th/content/check-in/,
+181,Transavia,Holanda,https://www.transavia.com/en-EU/my-transavia/check-in/login/,http_error,403,https://www.transavia.com/en-EU/my-transavia/check-in/login/,status_403
+182,Tunisair,Tunísia,https://www.tunisair.com/en/guide-utilisateur/online-check,ok,200,https://www.tunisair.com/en/guide-utilisateur/online-check,
+183,Turkish Airlines,Turquia,https://www.turkishairlines.com/en-us/flights/manage-booking/,request_error,,,timeout
+184,United Airlines,Estados Unidos,https://www.united.com/en/us/checkin/,request_error,,,timeout
+185,Uzbekistan Airways,Uzbequistão,https://www.uzairways.com/en/online-registration,ok,200,https://www.uzairways.com/en/online-registration,
+186,Vietnam Airlines,Vietname,https://www.vietnamairlines.com/us/en/travel-information/check-in/online-check-in,ok,200,https://www.vietnamairlines.com/us/en/travel-information/check-in/online-check-in,
+187,Virgin Atlantic,Reino Unido,https://www.virginatlantic.com/PCCOciWeb/findBy,request_error,,,URLError:SSLCertVerificationError
+188,Viva Aerobus,México,https://www.vivaaerobus.com/es-mx/,request_error,,,timeout
+189,Volaris,México,https://www.volaris.com/mytrips/home,ok,200,https://www.volaris.com/mytrips/home,
+190,Vueling,Espanha,https://www.vueling.com/en/manage-your-flight/check-in,http_error,404,https://www.vueling.com/en/manage-your-flight/check-in,status_404
+191,WestJet,Canadá,https://www.westjet.com/en-us/manage/check-in,ok,200,https://www.westjet.com/en-us/manage/check-in,
+192,Wizz Air,Hungria,https://www.wizzair.com/en-gb/help-centre/check-in-and-boarding/check-in,ok,200,https://www.wizzair.com/en-gb/help-centre/check-in-and-boarding/check-in,
+193,Xiamen Air,China,https://www.xiamenair.com/en-ww/article-detail?articleLink=/cms-i18n-ow/cms-en-ww/contents/79963.json,ok,200,https://www.xiamenair.com/en-ww/article-detail?articleLink=/cms-i18n-ow/cms-en-ww/contents/79963.json,
