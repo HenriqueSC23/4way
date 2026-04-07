@@ -169,7 +169,7 @@ function getVisibleResults(results) {
 
 function buildSummary(total, visibleCount) {
   if (!state.query && state.country === "all") {
-    return `Mostrando ${visibleCount} de ${total} companhias. Comece digitando para reduzir os resultados por companhia, IATA ou prefixo.`;
+    return `Mostrando ${visibleCount} de ${total} companhias. Digite para filtrar por companhia, IATA ou prefixo.`;
   }
 
   const queryPart = state.query ? ` para "${state.query}"` : "";
@@ -242,7 +242,7 @@ function handleFilters() {
 function bootstrap() {
   if (!AIRLINES.length) {
     resultsSummary.textContent =
-      "Nenhuma base foi carregada. Gere o arquivo de dados antes de usar a pagina.";
+      "Nenhuma base foi carregada. Gere o arquivo de dados antes de usar a página.";
     return;
   }
 
@@ -261,7 +261,6 @@ function bootstrap() {
 form.addEventListener("submit", (event) => {
   event.preventDefault();
   handleFilters();
-  resultsContainer.scrollIntoView({ behavior: "smooth", block: "start" });
 });
 
 searchInput.addEventListener("input", handleFilters);
@@ -275,4 +274,3 @@ if (document.fonts?.ready) {
 window.addEventListener("resize", syncCountrySelectWidth);
 
 bootstrap();
-

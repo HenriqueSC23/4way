@@ -25,19 +25,15 @@
   <body>
     <div class="page-shell">
       <header class="hero-panel">
-        <div class="hero-header">
-          <img
+        <div class="hero-grid">
+          <section class="hero-copy">
+            <img
             class="brand-logo"
             src="./assets/figma/logo-4way-topo.png"
             alt="4way Travel"
             width="137"
             height="45"
           />
-          <span class="status-pill">Check-in assistido</span>
-        </div>
-
-        <div class="hero-grid">
-          <section class="hero-copy">
             <h1>Encontre o check-in certo do seu voo em poucos segundos.</h1>
             <p class="hero-description">
               Informe a companhia aérea do seu pacote, o código IATA ou o prefixo
@@ -103,6 +99,7 @@
                   <button class="primary-button" type="submit">
                     Encontrar Check-in
                   </button>
+
                   <button
                     class="secondary-button"
                     id="clear-button"
@@ -114,33 +111,30 @@
               </div>
             </form>
 
-            <div class="search-note">
-              Ao selecionar uma companhia, você será encaminhado para a página
-              oficial de check-in online do seu pacote.
+            <div class="inline-results" aria-labelledby="inline-results-title">
+              <div class="inline-results__header">
+                <p id="inline-results-title" class="inline-results__title">
+                  Companhias encontradas
+                </p>
+                <p id="results-summary" class="results-summary">
+                  Base completa carregada. Comece digitando para reduzir os resultados
+                  por companhia, IATA ou prefixo.
+                </p>
+              </div>
+
+              <div id="empty-state" class="empty-state" hidden>
+                <h3>Nenhuma companhia encontrada</h3>
+                <p>
+                  Tente buscar pelo nome da companhia, pelo código IATA, pelo prefixo
+                  do bilhete ou filtre por país.
+                </p>
+              </div>
+
+              <div id="results" class="results-grid results-grid--inline" aria-live="polite"></div>
             </div>
           </section>
         </div>
       </header>
-
-      <main class="results-panel" aria-labelledby="results-title">
-        <div class="results-header">
-          <h2 id="results-title">Escolha a companhia do seu pacote</h2>
-          <p id="results-summary" class="results-summary">
-            Base completa carregada. Comece digitando para reduzir os resultados
-            por companhia, IATA ou prefixo.
-          </p>
-        </div>
-
-        <div id="empty-state" class="empty-state" hidden>
-          <h3>Nenhuma companhia encontrada</h3>
-          <p>
-            Tente buscar pelo nome da companhia, pelo código IATA, pelo prefixo
-            do bilhete ou filtre por país.
-          </p>
-        </div>
-
-        <div id="results" class="results-grid" aria-live="polite"></div>
-      </main>
     </div>
   </body>
 </html>
