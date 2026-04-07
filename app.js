@@ -15,45 +15,12 @@ const resultsSummary = document.querySelector("#results-summary");
 const emptyState = document.querySelector("#empty-state");
 
 function syncCountrySelectWidth() {
-  const selectedOption = countrySelect.options[countrySelect.selectedIndex];
-
-  if (!selectedOption) {
-    return;
-  }
-
   if (window.matchMedia("(max-width: 720px)").matches) {
     countrySelect.style.width = "100%";
     return;
   }
 
-  const styles = window.getComputedStyle(countrySelect);
-  const canvas =
-    syncCountrySelectWidth.canvas ||
-    (syncCountrySelectWidth.canvas = document.createElement("canvas"));
-  const context = canvas.getContext("2d");
-
-  if (!context) {
-    return;
-  }
-
-  context.font = [
-    styles.fontStyle,
-    styles.fontVariant,
-    styles.fontWeight,
-    styles.fontSize,
-    styles.fontFamily,
-  ]
-    .filter(Boolean)
-    .join(" ");
-
-  const textWidth = context.measureText(selectedOption.text).width;
-  const paddingWidth =
-    parseFloat(styles.paddingLeft) +
-    parseFloat(styles.paddingRight) +
-    parseFloat(styles.borderLeftWidth) +
-    parseFloat(styles.borderRightWidth);
-
-  countrySelect.style.width = `${Math.ceil(textWidth + paddingWidth)}px`;
+  countrySelect.style.width = "100%";
 }
 
 function normalizeText(value) {
@@ -263,8 +230,7 @@ form.addEventListener("submit", (event) => {
   handleFilters();
 });
 
-searchInput.addEventListener("input", handleFilters);
-countrySelect.addEventListener("change", handleFilters);
+countrySelect.addEventListener("change", syncCountrySelectWidth);
 clearButton.addEventListener("click", resetFilters);
 
 if (document.fonts?.ready) {
